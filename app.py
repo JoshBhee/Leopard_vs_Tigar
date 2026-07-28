@@ -18,7 +18,7 @@ class DistanceLayer(layers.Layer):
         return distance
 
 # Paste the exact number printed in Colab Step 11
-DISTANCE_THRESHOLD = 0.0000  # <-- REPLACE with your actual printed value
+DISTANCE_THRESHOLD = 22.9557  # <-- REPLACE with your actual printed value
 
 @st.cache_resource
 def load_model():
